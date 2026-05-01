@@ -1,0 +1,89 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header, main{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow:  0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    margin: 25px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+header{
+    justify-content: center;
+}
+
+main{
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 250px;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+
+table{
+    width: 1010px;
+    height: auto;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    table-layout: fixed;
+}
+
+input{
+    height: 30px;
+    width: 400px;
+}
+
+th{
+    background-color: #e0e0e0;
+}
+
+button{
+    height: 30px;
+    width: 200px;
+    font-weight: bold;
+    background-color: #e0e0e0;
+    cursor: pointer;
+    border: solid 1px #000000;
+}
+
+td, tr{
+    height: 30px;
+    padding: 10px;
+    text-align: center;
+}
+
+table tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Gris muy claro */
+}
+
+table tr:nth-child(even) {
+    background-color: #ffffff; /* Blanco */
+}
+
+section{
+    margin-top: 40px;
+    display: flex;
+}
+
+#textoGris{
+    color: lightgray;
+}
